@@ -2,6 +2,13 @@
 
 Jogo no estilo Space Invaders feito em Python com Pygame para a disciplina ATR (Automação em Tempo Real) da UFMG, em 2019. O foco do trabalho é programação concorrente: tela, jogador, alienígenas, obstáculos e comunicação rodam em threads separadas, e o jogo envia eventos (início, placar, dano, término) por UDP a um servidor local.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/invaders-dark.svg">
+  <img src="docs/images/invaders-light.svg" width="560" alt="Duas fileiras de alienígenas, três barreiras e a nave do jogador">
+</picture>
+
+Ilustração dos elementos do jogo. Não é uma captura de tela.
+
 **Status:** projeto acadêmico concluído, mantido como arquivo. O relatório do trabalho está em `Relatório Space Invaders ATR.pdf`, e as instruções originais estão em [`readme.txt`](readme.txt).
 
 ## Estrutura
